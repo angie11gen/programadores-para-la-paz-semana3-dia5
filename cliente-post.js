@@ -1,6 +1,6 @@
 const http = require("http")
 
-const datos = "Propuesta: crear un canal comunitario de información verificada."
+const datos = "Propuesta: crear un canal digital comunitario de información verificada."
 
 const opciones = {
   hostname: "localhost",
@@ -27,7 +27,7 @@ const solicitud = http.request(opciones, (respuesta) => {
 })
 
 solicitud.on("error", (error) => {
-  console.log("No se pudo enviar la solicitud POST.")
+  console.log("No se pudo enviar tu solicitud POST.")
   console.log("Verifica que el servidor esté funcionando con npm start.")
   console.log("Detalle del error:", error.message)
 })
